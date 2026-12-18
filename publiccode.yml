@@ -1,0 +1,55 @@
+publiccodeYmlVersion: "0.8"
+name: OpenID Connect for Laravel
+url: https://github.com/minvws/nl-rdo-openid-connect-php-laravel
+softwareType: library
+developmentStatus: stable
+
+organisation:
+  uri: https://github.com/minvws
+  name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+platforms:
+  - web
+
+categories:
+  - identity-management
+  - it-security
+
+description:
+  en:
+    localisedName: OpenID Connect for Laravel
+    shortDescription: >-
+      OpenID Connect client for Laravel applications, based on
+      jumbojett/openid-connect-php.
+    longDescription: |
+      OpenID Connect for Laravel is an OpenID Connect implementation for
+      Laravel, based on the jumbojett/OpenID-Connect-PHP package. It provides a
+      convenient way to integrate OpenID Connect into your Laravel application.
+
+      The package offers a configurable login route, caching of the OpenID
+      Connect provider configuration, PKCE, private_key_jwt client
+      authentication and decryption of encrypted (JWE) user info responses. The
+      login response and exception handling can be replaced with your own
+      implementations.
+    features:
+      - Pre-configured, configurable login route
+      - Configuration through environment variables
+      - Caching of the OpenID Connect configuration
+      - PKCE support
+      - private_key_jwt client authentication
+      - Decryption of JWE user info responses
+      - Customizable login response and exception handlers
+
+legal:
+  license: EUPL-1.2
+  mainCopyrightOwner: Ministerie van Volksgezondheid, Welzijn en Sport
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en
